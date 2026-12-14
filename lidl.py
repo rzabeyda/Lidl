@@ -8,7 +8,7 @@ if not TOKEN:
     raise ValueError("BOT_TOKEN не найден в переменных окружения")
 
 # Ссылка на веб-шоп
-URL = "https://shop.skffmassage.com"
+URL = "https://shop.zayberman.com"
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
